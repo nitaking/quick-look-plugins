@@ -194,6 +194,14 @@ Run `brew install --cask cavoco/tap/preview3mf` or [download manually](https://g
 
 [![](screenshots/Preview3MF.png)](https://github.com/cavoco/Preview3MF)
 
+### [DBML Viewer for Mac](https://macdbmlviewer.com) 💰
+
+> Preview DBML files as ER diagrams in Finder, showing tables, relationships and TableGroups.
+
+Purchase on the [website](https://macdbmlviewer.com).
+
+[![](screenshots/DBMLViewerForMac.png)](https://macdbmlviewer.com)
+
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
